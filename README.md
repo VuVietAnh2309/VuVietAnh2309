@@ -324,6 +324,7 @@ PP-OCRv5 (detect + recognise)
 | [corefusion-benchmark](https://github.com/VuVietAnh2309/corefusion-benchmark) · [corefusion-datasets](https://github.com/VuVietAnh2309/corefusion-datasets) | Medical image fusion — benchmark toolkit and datasets |
 | [fer-emotion-augmentation](https://github.com/VuVietAnh2309/fer-emotion-augmentation) ⭐2 | Generative image modelling notebooks |
 | [laplace-sor-mpi](https://github.com/VuVietAnh2309/laplace-sor-mpi) | High-performance computing — Laplace solver in C |
+| [mac-tower-skill](https://github.com/VuVietAnh2309/mac-tower-skill) | **Claude Code skill** — your folders as a 3D glass office tower (three.js, no build), with animated agents, live screens and a privacy-safe folder scanner |
 
 ### 🗂️ All repositories by area
 
@@ -351,6 +352,7 @@ PP-OCRv5 (detect + recognise)
 | Repo | Topic |
 |------|-------|
 | [3d-office-agents](https://github.com/VuVietAnh2309/3d-office-agents) | 3D office visualising Claude Code agent sessions |
+| [mac-tower-skill](https://github.com/VuVietAnh2309/mac-tower-skill) | Claude Code skill — a folder tree rendered as a 3D office tower (three.js) |
 | [rag-gemini-chatbot](https://github.com/VuVietAnh2309/rag-gemini-chatbot) | RAG with Gemini |
 | [vss-medical-assistant](https://github.com/VuVietAnh2309/vss-medical-assistant) | Virtual assistant for customer-care Q&A |
 | [whisper-speech-to-text](https://github.com/VuVietAnh2309/whisper-speech-to-text) | Whisper speech-to-text: YouTube → punctuated transcript & summary (Gemini), video → SRT subtitles |
