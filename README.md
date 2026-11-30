@@ -322,7 +322,7 @@ PP-OCRv5 (detect + recognise)
 | [pattlite-fer](https://github.com/VuVietAnh2309/pattlite-fer) [![stars](https://img.shields.io/github/stars/VuVietAnh2309/pattlite-fer?style=flat&label=%E2%AD%90&color=e3b341)](https://github.com/VuVietAnh2309/pattlite-fer/stargazers) | Code for the **published JAIHC 2026 paper** — attention-based MobileNetV2 for facial expression recognition on edge devices |
 | [minirag-reproduction](https://github.com/VuVietAnh2309/minirag-reproduction) | Reproducing & dissecting MiniRAG — graph RAG for small language models |
 | [adaptive-ir-rl-reranking](https://github.com/VuVietAnh2309/adaptive-ir-rl-reranking) | Adaptive information retrieval experiments |
-| [corefusion-benchmark](https://github.com/VuVietAnh2309/corefusion-benchmark) · [corefusion-datasets](https://github.com/VuVietAnh2309/corefusion-datasets) | Medical image fusion — benchmark toolkit and datasets |
+| [corefusion-benchmark](https://github.com/VuVietAnh2309/corefusion-benchmark) · [corefusion-datasets](https://github.com/VuVietAnh2309/corefusion-datasets) | Medical image fusion — [🏆 leaderboard](https://github.com/VuVietAnh2309/corefusion-benchmark/blob/main/LEADERBOARD.md) of 9 published methods on CT/PET/SPECT–MRI with 35 MATLAB-verified metrics, plus the benchmark toolkit and datasets |
 | [fer-emotion-augmentation](https://github.com/VuVietAnh2309/fer-emotion-augmentation) ⭐2 | Generative image modelling notebooks |
 | [laplace-sor-mpi](https://github.com/VuVietAnh2309/laplace-sor-mpi) | High-performance computing — Laplace solver in C |
 | [mac-tower-skill](https://github.com/VuVietAnh2309/mac-tower-skill) | **Claude Code skill** — your folders as a 3D glass office tower (three.js, no build), with animated agents, live screens and a privacy-safe folder scanner |
@@ -336,7 +336,7 @@ PP-OCRv5 (detect + recognise)
 |------|-------|
 | [pattlite-fer](https://github.com/VuVietAnh2309/pattlite-fer) | Lightweight facial expression recognition (JAIHC 2026) |
 | [fusion-metrics](https://github.com/VuVietAnh2309/fusion-metrics) | Image-fusion evaluation metrics library on PyPI, MATLAB-verified |
-| [corefusion-benchmark](https://github.com/VuVietAnh2309/corefusion-benchmark) | Medical image fusion benchmark — evaluation CLI and outputs of 11 SOTA baselines (metrics: fusion-metrics) |
+| [corefusion-benchmark](https://github.com/VuVietAnh2309/corefusion-benchmark) | Medical image fusion leaderboard (9 methods × 3 tasks, 35 metrics via fusion-metrics), evaluation CLI and baseline outputs |
 | [corefusion-datasets](https://github.com/VuVietAnh2309/corefusion-datasets) | CoRe-Fusion datasets |
 | [medical-image-fusion-notes](https://github.com/VuVietAnh2309/medical-image-fusion-notes) | Medical image fusion — literature & topic research |
 | [adaptive-ir-rl-reranking](https://github.com/VuVietAnh2309/adaptive-ir-rl-reranking) | Adaptive information retrieval |
