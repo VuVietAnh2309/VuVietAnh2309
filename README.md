@@ -326,6 +326,7 @@ PP-OCRv5 (detect + recognise)
 | [fer-emotion-augmentation](https://github.com/VuVietAnh2309/fer-emotion-augmentation) ⭐2 | Generative image modelling notebooks |
 | [laplace-sor-mpi](https://github.com/VuVietAnh2309/laplace-sor-mpi) | High-performance computing — Laplace solver in C |
 | [mac-tower-skill](https://github.com/VuVietAnh2309/mac-tower-skill) | **Claude Code skill** — your folders as a 3D glass office tower (three.js, no build), with animated agents, live screens and a privacy-safe folder scanner |
+| [claude-wrapped](https://github.com/VuVietAnh2309/claude-wrapped) | **Claude Code plugin** — your year with Claude Code as a story you can post (9:16 image + MP4): hours together, streaks, peak hour, toolbelt and an agent personality, from local logs, numbers only |
 
 ### 🗂️ All repositories by area
 
@@ -354,6 +355,7 @@ PP-OCRv5 (detect + recognise)
 |------|-------|
 | [3d-office-agents](https://github.com/VuVietAnh2309/3d-office-agents) | 3D office visualising Claude Code agent sessions |
 | [mac-tower-skill](https://github.com/VuVietAnh2309/mac-tower-skill) | Claude Code skill — a folder tree rendered as a 3D office tower (three.js) |
+| [claude-wrapped](https://github.com/VuVietAnh2309/claude-wrapped) | Claude Code plugin — year-in-review story with 9:16 image / MP4 export for Instagram & Facebook |
 | [rag-gemini-chatbot](https://github.com/VuVietAnh2309/rag-gemini-chatbot) | RAG with Gemini |
 | [vss-medical-assistant](https://github.com/VuVietAnh2309/vss-medical-assistant) | Virtual assistant for customer-care Q&A |
 | [whisper-speech-to-text](https://github.com/VuVietAnh2309/whisper-speech-to-text) | Whisper speech-to-text: YouTube → punctuated transcript & summary (Gemini), video → SRT subtitles |
