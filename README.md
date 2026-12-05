@@ -51,11 +51,12 @@
 
 <!-- LATEST:START -->
 
-- 📦 [`fusion-metrics` **v1.5.0**](https://github.com/VuVietAnh2309/fusion-metrics/releases/tag/v1.5.0) released yesterday
+- 📦 [`fusion-metrics` **v1.5.0**](https://github.com/VuVietAnh2309/fusion-metrics/releases/tag/v1.5.0) released 2 days ago
+- 📈 **1.0k** PyPI downloads in the last 30 days
 - 🧭 **36** metrics shipped · roadmap complete
-- 🏷️ [`fusion-playground` v0.2.0](https://github.com/VuVietAnh2309/fusion-playground/releases/tag/v0.2.0) released yesterday
+- 🏷️ [`fusion-playground` v0.2.0](https://github.com/VuVietAnh2309/fusion-playground/releases/tag/v0.2.0) released 2 days ago
 
-<sub>Auto-updated daily by GitHub Actions · last run 04 Dec 2026</sub>
+<sub>Auto-updated daily by GitHub Actions · last run 05 Dec 2026</sub>
 <!-- LATEST:END -->
 
 ---
