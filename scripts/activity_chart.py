@@ -5,7 +5,8 @@ Nguồn dữ liệu:
   - Có GITHUB_TOKEN/GH_TOKEN  -> GraphQL contributionsCollection (chuẩn, ổn định).
   - Không có token            -> đọc trang public github.com/users/<user>/contributions.
 
-Dùng:  python3 scripts/activity_chart.py <user> [out_dir] [weeks]
+Dùng:  python3 scripts/activity_chart.py <user> [out_dir] [weeks | YYYY-MM-DD]
+        tham số thứ 3 là số tuần (mặc định 52) hoặc ngày bắt đầu, ví dụ 2026-08-01
 """
 import json
 import os
@@ -16,7 +17,9 @@ from datetime import date, timedelta
 
 USER = sys.argv[1] if len(sys.argv) > 1 else "VuVietAnh2309"
 OUT = sys.argv[2] if len(sys.argv) > 2 else "assets"
-WEEKS = int(sys.argv[3]) if len(sys.argv) > 3 else 52
+ARG = sys.argv[3] if len(sys.argv) > 3 else "52"
+SINCE = date.fromisoformat(ARG) if "-" in ARG else None
+WEEKS = None if SINCE else int(ARG)
 
 
 # ---------------------------------------------------------------- data
@@ -54,6 +57,8 @@ if not days:
     sys.exit("Không lấy được dữ liệu contribution")
 
 today = max(date.fromisoformat(d) for d in days)
+if SINCE:
+    WEEKS = -(-((today - SINCE).days + 1) // 7)  # đủ tuần để phủ từ SINCE tới hôm nay
 # Gom theo tuần, tuần cuối kết thúc ở "today".
 weeks = []
 for w in range(WEEKS - 1, -1, -1):
@@ -62,7 +67,8 @@ for w in range(WEEKS - 1, -1, -1):
     weeks.append((end, total))
 
 # Stats
-total_year = sum(v for d, v in days.items() if date.fromisoformat(d) > today - timedelta(days=365))
+start = SINCE or today - timedelta(days=364)
+total_year = sum(v for d, v in days.items() if start <= date.fromisoformat(d) <= today)
 streak, cur = 0, today
 if days.get(cur.isoformat(), 0) == 0:  # hôm nay chưa commit thì tính tới hôm qua
     cur -= timedelta(days=1)
@@ -91,6 +97,8 @@ def xy(i, v):
 
 
 pts = [xy(i, v) for i, (_, v) in enumerate(weeks)]
+SPAN = f"since {SINCE.strftime('%b %Y')}" if SINCE else f"last {WEEKS} weeks"
+TOTAL_LABEL = f"contributions since {SINCE.strftime('%b')}" if SINCE else "contributions / year"
 
 
 def smooth(points):
@@ -138,8 +146,8 @@ def render(t):
 
     # Header
     o.append(f'<text x="{PL - 16}" y="40" font-size="18" font-weight="600" fill="{c["text"]}">Contribution activity</text>')
-    o.append(f'<text x="{PL - 16}" y="60" font-size="12" fill="{c["muted"]}">Weekly contributions · last {WEEKS} weeks</text>')
-    stats = [(f"{total_year}", "contributions / year"), (f"{streak} days", "current streak"),
+    o.append(f'<text x="{PL - 16}" y="60" font-size="12" fill="{c["muted"]}">Weekly contributions · {SPAN}</text>')
+    stats = [(f"{total_year}", TOTAL_LABEL), (f"{streak} days", "current streak"),
              (f"{best_val}", "best week"), (growth, "last 4 weeks vs. avg")]
     sx = W - PR
     for val, lab in reversed(stats):

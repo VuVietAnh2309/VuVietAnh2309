@@ -81,7 +81,7 @@ jobs:
       - name: Build activity curve chart
         env:
           GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
-        run: python3 scripts/activity_chart.py VuVietAnh2309 assets 52
+        run: python3 scripts/activity_chart.py VuVietAnh2309 assets 2026-08-01
 
       # Animation "con rắn" ăn contribution graph, 2 bản light/dark.
       - name: Build contribution snake
