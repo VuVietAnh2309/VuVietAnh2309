@@ -6,7 +6,7 @@
 
 <!-- Typing animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&random=false&width=680&lines=Automated+Essay+Scoring+%40+Prep+Education;LLM+Serving%3A+vLLM+%2B+PagedAttention;Healthcare+AI+%7C+EdTech+AI+%7C+Computer+Vision;IEEE+CEC+2024+%26+Springer+JAIHC+2026;2nd+Place+%E2%80%94+VLSP+2026+(Top+1+private+test)" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&random=false&width=680&lines=AI+Engineer+%40+XIX;Automated+Essay+Scoring+%40+Prep+Education;LLM+Serving%3A+vLLM+%2B+PagedAttention;Healthcare+AI+%7C+EdTech+AI+%7C+Computer+Vision;IEEE+CEC+2024+%26+Springer+JAIHC+2026;2nd+Place+%E2%80%94+VLSP+2026+(Top+1+private+test)" alt="Typing SVG"/>
 </p>
 
 <!-- Badges -->
@@ -38,7 +38,7 @@
 
 > AI Engineer & MSc student — I build and **ship** ML/LLM systems to production, mostly in Education and Healthcare.
 
-- 🏢 **AI Engineer @ Prep Education** — Automated Essay Scoring, grammar correction & LLM serving for IELTS learners
+- 🏢 **AI Engineer @ XIX** (since Jan 2027) · before: Prep Education — Automated Essay Scoring, grammar correction & LLM serving for IELTS learners
 - 🎓 **MSc, Computer Science** @ HUST (Jun 2025 – Present, CPA 3.71/4.0) · BSc (Honours), CPA 3.48/4.0
 - 📄 **Publications** — [IEEE CEC 2024](https://doi.org/10.1109/CEC60901.2024.10612029) · [Springer JAIHC 2026](https://doi.org/10.1007/s12652-026-05116-0)
 - 🏆 **Awards** — 🥈 VLSP 2026 (Top 1 private test) · 🥈 WiDS Datathon 2023 (Kaggle)
@@ -63,7 +63,9 @@
 
 ## 💼 Experience
 
-### <img src="https://img.shields.io/badge/Current-00c853?style=flat-square" alt="Current"/> Prep Education — AI Engineer · Oct 2025 – Present
+### <img src="https://img.shields.io/badge/Current-00c853?style=flat-square" alt="Current"/> XIX — AI Engineer · Jan 2027 – Present
+
+### <img src="https://img.shields.io/badge/2025--2026-1e88e5?style=flat-square" alt="2025-2026"/> Prep Education — AI Engineer · Oct 2025 – Dec 2026
 
 <details>
 <summary>🎯 <b>Automated Essay Scoring (AES)</b> — IELTS Writing & Speaking</summary>
