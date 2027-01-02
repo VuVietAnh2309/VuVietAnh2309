@@ -51,12 +51,12 @@
 
 <!-- LATEST:START -->
 
-- 📦 [`fusion-metrics` **v1.6.1**](https://github.com/VuVietAnh2309/fusion-metrics/releases/tag/v1.6.1) released 13 days ago
-- 📈 **872** PyPI downloads in the last 30 days
+- 📦 [`fusion-metrics` **v1.6.1**](https://github.com/VuVietAnh2309/fusion-metrics/releases/tag/v1.6.1) released 14 days ago
+- 📈 **731** PyPI downloads in the last 30 days
 - 🧭 **36** metrics shipped · roadmap complete
-- 🏷️ [`mac-tower-skill` v1.4.0](https://github.com/VuVietAnh2309/mac-tower-skill/releases/tag/v1.4.0) released 16 days ago
+- 🏷️ [`mac-tower-skill` v1.4.0](https://github.com/VuVietAnh2309/mac-tower-skill/releases/tag/v1.4.0) released 17 days ago
 
-<sub>Auto-updated daily by GitHub Actions · last run 01 Jan 2027</sub>
+<sub>Auto-updated daily by GitHub Actions · last run 02 Jan 2027</sub>
 <!-- LATEST:END -->
 
 ---
